@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: demo
+
+jwt:
+  token:
+      expired: 1800
+      iss: "auth-service"

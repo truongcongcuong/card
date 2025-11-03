@@ -1,0 +1,88 @@
+.game-table {
+    /* background: url("/table-bg.jpg") center/cover no-repeat; */
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2vh;
+    box-sizing: border-box;
+}
+
+.player-area {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 40vh;
+    /* giới hạn chiều cao */
+    max-width: 100%;
+    /* giới hạn chiều rộng */
+    overflow: hidden;
+    /* ẩn phần tràn */
+    box-sizing: border-box;
+}
+
+.rotated {
+    transform: rotate(180deg);
+}
+
+.life {
+    flex: 0 0 auto;
+    height: 100%;
+    aspect-ratio: 63 / 88;
+    background: #333;
+    color: white;
+    writing-mode: vertical-rl;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
+
+.main-zone {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 0 1%;
+    box-sizing: border-box;
+}
+
+
+.cost-area {
+    height: 40%;
+    aspect-ratio: 4 / 1;
+    /* 4 lá ngang */
+    background: #d4c25c;
+    border-radius: 4px;
+}
+
+.character-area {
+    height: 55%;
+    aspect-ratio: 4 / 1.4;
+    /* 4 lá đứng */
+    background: #9c6ca8;
+    border-radius: 4px;
+}
+
+.side-zone {
+    flex: 0 0 auto;
+    height: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 5%;
+}
+
+.trash,
+.deck,
+.leader,
+.stage {
+    aspect-ratio: 63 / 88;
+    background: #222;
+    color: white;
+    font-size: 0.7rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+}
